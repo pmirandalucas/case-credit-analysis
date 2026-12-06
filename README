@@ -1,0 +1,33 @@
+Descrição do projeto
+=====================
+
+Estudo de caso para analise de aprovação de crédito.
+
+Conjunto de dados
+================
+- GiveSomeCredit [](https://www.kaggle.com/c/GiveMeSomeCredit) (modificado)
+
+Ferramentas
+===========
+
+- IPython           : 7.28.0
+- ipykernel         : 6.4.1
+- jupyter_client    : 7.0.5
+- notebook          : 6.4.4
+- qtconsole         : 5.1.1
+- numpy             : 1.20.3
+- matplotlib        : 3.3.4
+- pandas            : 1.2.5
+- scikit learn      : 0.24.2 
+- seaborn           : 0.11.2
+
+Diretórios e arquivos
+=====================
+.
+├── case/
+│   ├── resultado.csv   : resutaldo final gerado com o notebook 'Case_estudo.ipynb'
+│   ├── teste.csv       : arquivo com o conjunto de dados para previsão
+│   └── treino.csv      : arquivo com o conunto de dados para treino do modelo
+├── README              : descrição geral deste projeto
+└── Case_estudo.ipynb   : notebook com o estudo do case e criação do modelo preditivo
+
